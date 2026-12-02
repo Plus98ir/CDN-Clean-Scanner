@@ -1,10 +1,10 @@
 {
-  "version": "1.3",
-  "build": 39,
+  "version": "1.4",
+  "build": 40,
   "files": [
     "CDN-Clean-Scanner.exe",
-    "CDN-Clean-Scanner-v1.3-build39.exe",
+    "CDN-Clean-Scanner-v1.4-build40.exe",
     "CDN-Clean-Scanner.apk",
-    "CDN-Clean-Scanner-v1.3-build39.apk"
+    "CDN-Clean-Scanner-v1.4-build40.apk"
   ]
 }
